@@ -1,0 +1,19 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+.box {
+    padding: 20px;
+    border: 2px solid #1f4e79;
+    border-radius: 12px;
+}
+h2 {
+    color: darkgreen;
+    text-align: left;
+}
